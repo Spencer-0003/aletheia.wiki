@@ -1,7 +1,8 @@
 # Linux
 ## Requirements
 - `cargo`
-- `lib32-sqlite`
+- `libsqlite3`
+- `qt` >= 5.15
 
 ## Building
 Run `cargo build`
