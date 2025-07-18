@@ -2,6 +2,7 @@
 ## Requirements
 - `cargo`
 - `libsqlite3`
+- `libwayland`
 - `qt` >= 5.15
 
 ## Building
