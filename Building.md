@@ -23,3 +23,11 @@ Run `cargo build`
 
 ## Building
 Run `cargo build`
+
+# MacOS
+## Requirements
+- `cargo`
+- `qt` >= 5.15
+
+## Building
+Run `cargo build`
